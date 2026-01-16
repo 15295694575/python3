@@ -1,0 +1,12 @@
+数字
+
+x = range(10)
+
+# 循环
+for n in x:print(n)
+
+# 解包
+print(*range(10), sep=', ')
+
+# 转换成list
+print(list(range(10)))
